@@ -1,0 +1,17 @@
+{
+  "sd-turbo": {
+    "title": "SD-Turbo", "repo": "stabilityai/sd-turbo", "architecture": "Latent diffusion UNet (SD 2.1 distilled)",
+    "license": "Stability AI Community License", "backend": "PyTorch MPS", "precision": "fp16",
+    "download_gb": 2.4, "max_side": 768, "default_side": 512, "default_steps": 2, "size_multiple": 8,
+    "modes": ["txt2img", "img2img", "inpaint"], "negative_prompt": "only when guidance > 1",
+    "max_references": 0, "lora": true, "scheduler": "EulerDiscrete"
+  },
+  "flux2-klein-4b": {
+    "title": "FLUX.2 klein 4B (4-bit)", "repo": "mlx-community/flux2-klein-4b-4bit", "architecture": "Rectified-flow diffusion transformer",
+    "license": "Apache-2.0", "backend": "MLX", "precision": "4-bit quantized",
+    "download_gb": 4.3, "max_side": 1024, "default_side": 768, "default_steps": 4, "size_multiple": 16,
+    "modes": ["txt2img", "edit", "inpaint", "outpaint"], "negative_prompt": "not supported (distilled)",
+    "max_references": 8, "lora": false, "scheduler": "FlowMatchEuler",
+    "reference_method": "Native reference-token conditioning. No per-reference weights: roles and order are written into the prompt."
+  }
+}
