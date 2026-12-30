@@ -16,3 +16,7 @@ In `Research/diffusion_video/`, rendered from tensors captured in real FLUX.2 kl
 - `diffusion_fox_house_split.mp4` (`make_split.py`): two generations, fox on top and house below
 
 Run with `PYTHONPATH=Python .venv/bin/python Research/diffusion_video/make_split.py out.mp4` (needs ffmpeg).
+
+## Licence
+
+The code is MIT licensed (see `LICENSE`). Model weights are not included and keep their own licences, listed in `Configurations/models.json`.
